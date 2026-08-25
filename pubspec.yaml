@@ -1,0 +1,15 @@
+name: maritime_ais_vessel_port_logistics_flutter_maritime_ais_hub_v2026_b62
+description: Maritime AIS Vessel Traffic Management & Port Logistics Hub powered by Dart 3.4 / Flutter Web Maritime AIS Vessel & Port Logistics Hub
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
